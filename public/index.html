@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLACKIEST DAMO | Lamborghini Huracán Scrollytelling Experience</title>
+  <!-- Google Fonts: Montserrat and Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="loader-logo">DAMO'S 29TH</div>
+      <h2 id="loader-status" class="loader-status">CALIBRATING V10 ENGINE...</h2>
+      <div class="loader-progress-bar">
+        <div id="loader-progress" class="loader-progress-fill" style="width: 0%"></div>
+      </div>
+      <p class="loader-sub">PRELOADING HYPER-RESOLUTION ASSETS • PLEASE WAIT</p>
+    </div>
+  </div>
+
+  <!-- Apple-Style Navigation Bar -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-text">DAMO's 29th</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" id="home-nav-link">Home</a></li>
+        <li><a href="#engine" id="engine-nav-link">Engine</a></li>
+        <li><a href="#aero" id="aero-nav-link">Aerodynamics</a></li>
+        <li><a href="#exhaust" id="exhaust-nav-link">Exhaust</a></li>
+        <li><a href="#specs" id="specs-nav-link">Specs</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Audio Trigger Button -->
+        <button id="audio-toggle" class="audio-btn" aria-label="Toggle V10 Engine Sound">
+          <div class="sound-waves">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <span class="audio-btn-text">V10 SOUND</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Interactive Audio Prompt Modal (Apple-style) -->
+  <div id="audio-prompt" class="audio-prompt-container active">
+    <div class="audio-prompt-card">
+      <div class="prompt-icon">🔊</div>
+      <h3>Enable Visceral V10 Audio?</h3>
+      <p>This experience features a real-time scroll-linked V10 engine audio synthesizer. Enable audio for a fully immersive cinematic reveal.</p>
+      <div class="prompt-buttons">
+        <button id="prompt-decline" class="btn-secondary">Mute</button>
+        <button id="prompt-accept" class="btn-primary">Enable Sound</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scrollytelling Wrapper -->
+  <main class="scroll-container">
+    
+    <!-- Sticky Canvas Background Viewport -->
+    <div class="canvas-viewport" id="canvas-container">
+      <!-- Ambient Glow Behind Product -->
+      <div class="ambient-glow"></div>
+      
+      <!-- HTML5 Canvas for Image Sequence -->
+      <canvas id="scrolly-canvas"></canvas>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator">
+      <div id="scroll-bar" class="scroll-indicator-fill"></div>
+    </div>
+
+    <!-- Storytelling Overlay Sections -->
+    <section class="scroll-section" id="sec-hero">
+      <div class="content-wrapper centered">
+        <span class="hero-tag">HURACÁN TECNICA • FOR DAMO'S 29TH BIRTHDAY</span>
+        <h1 class="hero-title text-gradient">BLACKIEST DAMO</h1>
+        <p class="hero-subtitle">THE ESOTERIC INCISIVE DAMO</p>
+        <p class="hero-lead">Flagship DESIGN, re‑engineered for a world that never stops.</p>
+        <div class="scroll-prompt">
+          <span class="scroll-text">SCROLL TO IGNITE</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section" id="sec-engine">
+      <div class="content-wrapper left-aligned">
+        <div class="reveal-card">
+          <span class="card-tag">01 / PERFORMANCE</span>
+          <h2 class="card-title text-gradient">Precision-engineered for silence.</h2>
+          <p class="card-text">
+            Custom drivers, sealed acoustic chambers, and optimized airflow deliver studio-grade clarity.
+          </p>
+          <p class="card-text">
+            Every component is tuned for balance, power, and comfort—hour after hour.
+          </p>
+          <div class="damo-birthday-note">
+            <span class="note-label">DAMO CALIBRATION</span>
+            <p>"Like Damo’s drive, it knows no limits. Calibrated for those who demand ultimate precision."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section" id="sec-aero">
+      <div class="content-wrapper right-aligned">
+        <div class="reveal-card">
+          <span class="card-tag">02 / INTELLIGENCE</span>
+          <h2 class="card-title text-gradient">Adaptive noise cancelling, redefined.</h2>
+          <div class="card-bullet-list">
+            <div class="bullet-item">
+              <span class="bullet-icon">✦</span>
+              <p>Multi-microphone array listens in every direction.</p>
+            </div>
+            <div class="bullet-item">
+              <span class="bullet-icon">✦</span>
+              <p>Real-time noise analysis adjusts to your environment.</p>
+            </div>
+            <div class="bullet-item">
+              <span class="bullet-icon">✦</span>
+              <p>Your music stays pure—planes, trains, and crowds fade away.</p>
+            </div>
+          </div>
+          <div class="damo-birthday-note">
+            <span class="note-label">AERODYNAMICS NOTE</span>
+            <p>Sculpted with a rear wing that pushes boundaries, much like Damo slices through obstacles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section" id="sec-exhaust">
+      <div class="content-wrapper left-aligned">
+        <div class="reveal-card">
+          <span class="card-tag">03 / ACOUSTICS</span>
+          <h2 class="card-title text-gradient">Immersive, lifelike sound.</h2>
+          <p class="card-text">
+            High-performance drivers unlock detail, depth, and texture in every track.
+          </p>
+          <p class="card-text">
+            AI-enhanced upscaling restores clarity to compressed audio, so every note feels alive.
+          </p>
+          <div class="damo-birthday-note">
+            <span class="note-label">V10 EXHAUST NOTES</span>
+            <p>Visceral sound frequencies echoing Damo's birthday roar across the landscape.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section" id="sec-cta">
+      <div class="content-wrapper centered">
+        <div class="final-cta-card" style="text-align: left; max-width: 720px;">
+          <span class="birthday-badge" style="display: block; margin: 0 auto 30px auto; width: max-content;">BIRTHDAY COMMUNIQUE</span>
+          
+          <h2 class="cta-title text-gradient" style="text-align: center; margin-bottom: 30px; font-size: 2.3rem; line-height: 1.1;">
+            Happy birthday kalmuhee bhaii
+          </h2>
+          
+          <p class="birthday-letter-text">
+            I swear there is never a dull moment when you’re around. You are the absolute "Patake Wala" of our group, always bringing the energy and the chaos wherever we go.
+          </p>
+          
+          <p class="birthday-letter-text">
+            To my "black bhai," thank you for always keeping it 100 and having my back no matter what. You’re more than just a best friend, you’re family. We’ve been through some wild times together, and honestly, I wouldn’t trade our stupid inside jokes and late-night plans for anything.
+          </p>
+          
+          <p class="birthday-letter-text">
+            I hope this year treats you incredibly well and brings you all the success you're working for.
+          </p>
+          
+          <div class="birthday-letter-highlight">
+            ENJOY YOURRR LAST BIRTHDAY WHEN YOU ARE AN OBESEEEEEEE ! <br>
+            THIS YEAR IS YOURS TO CHANGEEE !
+          </div>
+          
+          <div class="cta-actions" style="margin-bottom: 0; justify-content: center;">
+            <button id="cta-experience" class="btn-primary" style="padding: 12px 24px;">IGNITE V10 ROAR</button>
+            <button id="cta-wish" class="btn-secondary" style="padding: 12px 24px;">SPARK CELEBRATION</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Engine Info Modal -->
+  <div id="engine-modal" class="modal-container">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-engine" aria-label="Close modal">&times;</button>
+      <span class="modal-tag">HEART OF THE TECNICA</span>
+      <h2 class="modal-title">Naturally Aspirated V10</h2>
+      <div class="modal-body">
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <td>Engine Layout</td>
+              <td>10 cylinders in V, 90° angle, dual injection</td>
+            </tr>
+            <tr>
+              <td>Displacement</td>
+              <td>5,204 cm³ (317.6 cu in)</td>
+            </tr>
+            <tr>
+              <td>Peak Output</td>
+              <td>640 HP @ 8,000 RPM</td>
+            </tr>
+            <tr>
+              <td>Max Torque</td>
+              <td>565 Nm @ 6,500 RPM</td>
+            </tr>
+            <tr>
+              <td>Compression Ratio</td>
+              <td>12.7:1</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div class="modal-card-highlight">
+          <h4>V10 Throttle Calibrations</h4>
+          <p>Unlike turbocharged motors, the 5.2L V10 responds instantaneously to throttle requests. Power delivery is perfectly linear, rising continuously to a peak at 8,000 RPM, accompanied by an unfiltered exhaust growl.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aerodynamics Modal -->
+  <div id="aero-modal" class="modal-container">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-aero" aria-label="Close modal">&times;</button>
+      <span class="modal-tag">AERODYNAMIC DOMINANCE</span>
+      <h2 class="modal-title">Sculpted Aerodynamics</h2>
+      <div class="modal-body">
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <td>Rear Downforce</td>
+              <td>+35% compared to Huracán EVO</td>
+            </tr>
+            <tr>
+              <td>Drag Reduction</td>
+              <td>-20% drag coefficient improvement</td>
+            </tr>
+            <tr>
+              <td>Fixed Rear Wing</td>
+              <td>Carbon fiber, optimized endplate airflow guides</td>
+            </tr>
+            <tr>
+              <td>Brake Airflow Cooling</td>
+              <td>Dedicated aerodynamic deflector underbody channels</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div class="modal-card-highlight">
+          <h4>Stability & Grip</h4>
+          <p>By shifting the aerodynamic balance, the Tecnica stabilizes the rear axle under high-speed cornering and heavy braking. Downforce is maximized without causing excessive drag, keeping the car firmly planted up to 325 km/h.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Exhaust Acoustics Modal -->
+  <div id="exhaust-modal" class="modal-container">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-exhaust" aria-label="Close modal">&times;</button>
+      <span class="modal-tag">V10 ACOUSTICS</span>
+      <h2 class="modal-title">Calibrated Exhaust System</h2>
+      <div class="modal-body">
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <td>Tailpipe Geometry</td>
+              <td>Hexagonal dual outlet ports</td>
+            </tr>
+            <tr>
+              <td>Valve Control</td>
+              <td>Electronic active bypass valves</td>
+            </tr>
+            <tr>
+              <td>Sound Output</td>
+              <td>Calibrated acoustic resonance chambers</td>
+            </tr>
+            <tr>
+              <td>Shift Feedback</td>
+              <td>Exhaust overrun engine pop on downshifts</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div class="modal-card-highlight">
+          <h4>Acoustic Calibrations</h4>
+          <p>The hexagonal sports exhaust pipes bypass silencer blocks during aggressive driving modes (Sport/Corsa). Frequencies are tuned to project a high-frequency mechanical scream that grows exponentially above 5,000 RPM.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Technical Specs Modal -->
+  <div id="specs-modal" class="modal-container">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="close-modal" aria-label="Close specs">&times;</button>
+      <span class="modal-tag">ENGINEERING SPECIFICATIONS</span>
+      <h2 class="modal-title">Lamborghini Huracán Tecnica</h2>
+      
+      <div class="modal-body">
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <td>Engine Type</td>
+              <td>Naturally Aspirated V10, 90° (5.2L)</td>
+            </tr>
+            <tr>
+              <td>Displacement</td>
+              <td>5,204 cm³ (317.6 cu in)</td>
+            </tr>
+            <tr>
+              <td>Max Power</td>
+              <td>640 HP (470 kW) @ 8,000 rpm</td>
+            </tr>
+            <tr>
+              <td>Max Torque</td>
+              <td>565 Nm (417 lb-ft) @ 6,500 rpm</td>
+            </tr>
+            <tr>
+              <td>Acceleration (0-100 km/h)</td>
+              <td>3.2 seconds</td>
+            </tr>
+            <tr>
+              <td>Top Speed</td>
+              <td>325 km/h (202 mph)</td>
+            </tr>
+            <tr>
+              <td>Dry Weight</td>
+              <td>1,379 kg (3,040 lbs)</td>
+            </tr>
+            <tr>
+              <td>Drive Type</td>
+              <td>Rear-Wheel Drive (RWD) with rear-wheel steering</td>
+            </tr>
+          </tbody>
+        </table>
+        
+        <div class="modal-card-highlight">
+          <h4>V10 Acoustic Calibrations</h4>
+          <p>The acoustic output of the Huracán Tecnica is specifically adjusted to combine interior comfort with an enhanced, razor-sharp motor soundtrack at high revs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Birthday Wishes Panel (Confetti & Message) -->
+  <div id="wish-panel" class="modal-container">
+    <div class="modal-overlay"></div>
+    <div class="wish-content" style="max-width: 650px;">
+      <button class="modal-close" id="close-wish" aria-label="Close wishes">&times;</button>
+      <div class="wish-header">
+        <div class="birthday-cake">🎂</div>
+        <h2 class="text-gradient">Happy 29th Birthday, Damo!</h2>
+        <p class="wish-tagline">To the absolute "Patake Wala" of our group.</p>
+      </div>
+      
+      <div class="wish-body">
+        <div class="wishes-list">
+          <div class="wish-item" style="border-color: rgba(0, 214, 255, 0.15);">
+            <span class="wish-author" style="color: var(--accent-cyan);">Message from Rohan</span>
+            <p class="wish-text" style="color: rgba(255,255,255,0.8); font-style: normal; font-size: 0.95rem; line-height: 1.5;">
+              "Bhai, I swear there is never a dull moment when you’re around. You bring the energy and the chaos wherever we go. Thank you for always keeping it 100 and having my back. You’re more than just a best friend, you’re family. We’ve been through some wild times together, and honestly, I wouldn’t trade our stupid inside jokes and late-night plans for anything. I hope this year treats you incredibly well and brings you all the success you're working for."
+            </p>
+          </div>
+          <div class="wish-item" style="border-color: rgba(255, 51, 102, 0.2); background: rgba(255, 51, 102, 0.02);">
+            <span class="wish-author" style="color: #FF3366;">THE CRITICAL WARNING</span>
+            <p class="wish-text" style="color: #fff; font-weight: 700; font-style: italic; font-size: 0.95rem; line-height: 1.4; text-shadow: 0 0 10px rgba(255,51,102,0.15);">
+              "ENJOY YOURRR LAST BIRTHDAY WHEN YOU ARE AN OBESEEEEEEE! THIS YEAR IS YOURS TO CHANGEEE!"
+            </p>
+          </div>
+        </div>
+        
+        <div class="birthday-cta-action">
+          <button id="trigger-confetti" class="btn-primary" style="padding: 12px 28px;">Ignite Sparklers</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canvas elements for Confetti -->
+  <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+  <!-- Client-side Animation & Interaction Logic -->
+  <script src="app.js" defer></script>
+</body>
+</html>
