@@ -36,7 +36,7 @@ async function init() {
     window.addEventListener('resize', resizeCanvas);
 
     // Fetch dynamic frame colors
-    const response = await fetch('/lambo4k_colors.json');
+    const response = await fetch('lambo4k_colors.json');
     bgColors = await response.json();
   } catch (err) {
     console.warn('Failed to load colors JSON, using default dark backgrounds', err);
@@ -56,7 +56,7 @@ function preloadFramesProgressively() {
   for (let i = 0; i < TOTAL_FRAMES; i++) {
     const img = new Image();
     // Image source path served by Express
-    img.src = `/lambo4k/lambo4k_${String(i).padStart(5, '0')}.jpg`;
+    img.src = `lambo4k/lambo4k_${String(i).padStart(5, '0')}.jpg`;
     images[i] = { img, loaded: false };
 
     const handleFrameComplete = () => {

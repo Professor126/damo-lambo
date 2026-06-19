@@ -11,20 +11,12 @@ app.use((req, res, next) => {
   next();
 });
 
-// Serve public directory
-app.use(express.static(path.join(__dirname, 'public')));
-
-// Serve lambo4k frames directory
-app.use('/lambo4k', express.static(path.join(__dirname, 'lambo4k')));
-
-// Endpoint for colors JSON
-app.get('/lambo4k_colors.json', (req, res) => {
-  res.sendFile(path.join(__dirname, 'lambo4k_colors.json'));
-});
+// Serve static files from the root directory
+app.use(express.static(__dirname));
 
 // Fallback middleware to serve index.html for any unmatched routes
 app.use((req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 app.listen(PORT, () => {
